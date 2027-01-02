@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Farm policy briefing</title>
+<meta name="claude:search" content="Daily 20-minute magazine-style reading for Stoa Team Policy debaters on the 2026-27 agriculture resolution: government evidence cards with full citations, affirmative and negative arguments, news updates, quizzes, a card builder that checks Stoa evidence rules, points and stickers.">
+<meta name="robots" content="noindex">
+<meta name="description" content="A free daily magazine-style briefing on U.S. farm policy for high school Team Policy debaters: stories, checked evidence cards with citations, both sides of each argument, quizzes and daily news.">
+<meta property="og:title" content="Farm policy briefing">
+<meta property="og:description" content="A free daily magazine-style briefing on U.S. farm policy for high school Team Policy debaters: stories, checked evidence cards with citations, both sides of each argument, quizzes and daily news.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6c531'/%3E%3Cpath d='M16 28V10M16 16c-6 0-8-4-8-8 6 0 8 4 8 8zm0 7c6 0 8-4 8-8-6 0-8 4-8 8z' stroke='%2312301f' stroke-width='2.5' fill='%231f6b3f'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@600;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --wheat:light-dark(#f6c531,#d9a916);
+  --on-wheat:#12301f;
+  --page:light-dark(#f3f6ee,#0f1d15);
+  --card:light-dark(#ffffff,#182a1f);
+  --ink:light-dark(#12301f,#eaf2e6);
+  --soft:light-dark(#4b6153,#a9bdae);
+  --line:light-dark(#cfdac9,#33493b);
+  --green:light-dark(#1f6b3f,#7fcf96);
+  --on-green:light-dark(#ffffff,#0f1d15);
+  --red:light-dark(#b72f1a,#ff9c86);
+  --aff:light-dark(#1f5f99,#8fc4f2);
+  --neg:light-dark(#8a4a12,#f0b072);
+  --mark:light-dark(#ffe98f,#6b570c);
+  --good:light-dark(#dff1e0,#1f4129);
+  --bad:light-dark(#fbe3dd,#4d2219);
+  --head:Rokkitt,Rockwell,Georgia,serif;
+  --serif:"Source Serif 4",Georgia,serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.55 var(--body)}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6.4vw,3.7rem)}
+h2{font-size:1.75rem}
+h3{font-size:1.32rem}
+p{margin:0 0 .8em}
+p:last-child{margin-bottom:0}
+a{color:var(--green);text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #12301f;outline-offset:0;box-shadow:0 0 0 6px #fff;border-radius:4px;position:relative;z-index:1}
+nav a:focus-visible{outline-color:#12301f;outline-offset:-6px;box-shadow:inset 0 0 0 3px #fff}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.read{max-width:68ch}
+.soft{color:var(--soft)}
+.small{font-size:.92rem}
+[hidden]{display:none!important}
+footer{padding-bottom:40px}
+footer p{max-width:75ch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink);color:var(--page)}
+nav .wrap{display:flex;gap:2px;padding:0 10px}
+nav a{flex:0 1 auto;color:inherit;text-decoration:none;padding:12px 14px;min-height:48px;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:6px}
+nav a[aria-current=page]{background:var(--wheat);color:var(--on-wheat)}
+.badge{background:var(--red);color:light-dark(#fff,#0f1d15);border-radius:99px;font-size:.8rem;min-width:22px;padding:0 6px;text-align:center;font-weight:700}
+
+header{background:var(--wheat);color:var(--on-wheat);padding:30px 0 34px}
+header .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:34px;align-items:center}
+header p{max-width:42ch}
+.res{font-size:1.12rem;margin-top:12px}
+.start{display:inline-flex;align-items:center;min-height:52px;margin-top:18px;padding:12px 24px;border-radius:8px;background:#12301f;color:#fff;font-weight:700;font-size:1.15rem;text-decoration:none}
+.start:hover{background:#1f6b3f}
+.stats{display:flex;flex-wrap:wrap;gap:8px 24px;margin:18px 0 0;padding:0}
+.stats div{display:flex;flex-direction:column-reverse}
+.stats dt{font-size:.95rem}
+.stats dd{margin:0;font:800 1.75rem/1 var(--head);font-variant-numeric:tabular-nums}
+.bar{height:10px;background:rgba(18,48,31,.2);border-radius:9px;margin:12px 0 4px;max-width:340px;overflow:hidden}
+.bar i{display:block;height:100%;background:#1f6b3f;transition:width .5s}
+
+.farm{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:88px;gap:7px;background:#e9dcae;padding:7px;border-radius:10px;transform-origin:center}
+.plot{position:relative;border:0;border-radius:5px;padding:8px;text-align:left;color:#fff;overflow:hidden;grid-column:span 2;background:repeating-linear-gradient(var(--a),#7a5334 0 7px,#6b472b 7px 14px)}
+.plot:nth-child(-n+2){grid-column:span 3}
+.plot.next{box-shadow:0 0 0 4px #b72f1a}
+.plot.done{background:repeating-linear-gradient(var(--a),var(--c1) 0 7px,var(--c2) 7px 14px)}
+.plot b,.plot span{display:inline-block;background:#12301f;border-radius:3px;padding:1px 6px;font-size:.9rem;line-height:1.3;position:relative}
+.plot svg{position:absolute;right:4px;top:3px;width:42px;height:42px}
+.plot:hover{filter:brightness(1.12)}
+
+main.wrap{padding-top:32px;padding-bottom:70px}
+section{margin:0 0 40px}
+section>h2{margin-bottom:12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.stack{display:grid;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{background:var(--green);color:var(--on-green);border:0;border-radius:7px;min-height:44px;padding:9px 16px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--soft)}
+.btn:hover{filter:brightness(1.1)}
+.btn:disabled{opacity:1;background:var(--good);color:var(--ink);cursor:default;filter:none}
+.side{font-weight:700;font-size:1rem;line-height:1.3;border-radius:4px;padding:4px 10px;color:light-dark(#fff,#0f1d15);display:inline-block}
+.side.aff{background:var(--aff)}.side.neg{background:var(--neg)}.side.both{background:var(--ink)}
+h3>.side{font:700 1.08rem/1.3 var(--body);margin-bottom:10px}
+.news li{padding:4px 0;border-top:1px solid var(--line)}
+.news{list-style:none;margin:0;padding:0}
+.news li:first-child{border-top:0}
+.news details[open]{padding-bottom:12px}
+.new{background:var(--red);color:light-dark(#fff,#0f1d15);border-radius:4px;padding:1px 7px;font-weight:700;font-size:.88rem;margin-right:8px}
+.cardhead{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:8px}
+blockquote{margin:12px 0;padding:16px 18px;background:var(--page);border-radius:7px;max-width:64ch;font-size:1.14rem}
+mark{font-weight:600;background:var(--mark);color:inherit;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:1px 0}
+.cite{color:var(--soft);font-size:.97rem;max-width:76ch;overflow-wrap:anywhere}
+.warn{background:var(--bad);border-radius:7px;padding:9px 13px;font-size:.98rem;margin:10px 0;max-width:74ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+dl.terms{margin:0;display:grid;gap:8px}
+dl.terms dt{font-weight:700}
+dl.terms dd{margin:0}
+.quiz button{display:block;width:100%;text-align:left;background:var(--page);border:1.5px solid var(--line);border-radius:7px;padding:10px 14px;min-height:44px;margin:7px 0}
+.quiz button.right{background:var(--good);border-color:var(--green)}
+.quiz button.wrong{background:var(--bad);border-color:var(--red)}
+.quiz button:disabled{cursor:default;color:inherit}
+label{display:block;font-weight:600}
+label span{font-weight:400;color:var(--soft)}
+input,select,textarea{width:100%;min-height:44px;font-size:1rem;padding:9px 11px;border:1.5px solid var(--soft);border-radius:7px;background:var(--card);margin-top:4px;font-weight:400}
+textarea{min-height:120px;resize:vertical}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .full{grid-column:1/-1}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.checks li{padding:8px 12px;border-radius:6px;background:var(--bad)}
+.checks li.ok{background:var(--good)}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;margin-bottom:18px}
+.stickers{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;list-style:none;padding:0;margin:0}
+.stickers li{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 10px}
+.stickers svg{width:92px;height:92px}
+.stickers li.no svg{filter:grayscale(1);opacity:.28}
+.fold{background:var(--card);border:1px solid var(--line);border-radius:10px}
+.fold summary{cursor:pointer;display:grid;grid-template-columns:112px minmax(0,1fr) minmax(0,240px) 20px;gap:6px 14px;align-items:center;padding:12px 16px;min-height:56px;list-style:none}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::after{content:"+";font-weight:700;font-size:1.4rem;line-height:1;text-align:center}
+.fold[open] summary::after{content:"\2212"}
+.fold summary .side{text-align:center;padding:4px 6px}
+.fold .ft{font-weight:600}
+.fold>.panel .cardhead>.side,.fold>[data-dup] h3{display:none}
+.fold>.panel{border:0;border-top:1px solid var(--line);border-radius:0 0 10px 10px}
+.tray{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;background:var(--good);border-radius:8px;padding:12px 16px;margin-bottom:16px}
+.rules li{margin-bottom:8px;max-width:70ch}
+/* Story */
+#briefing>section{max-width:720px;margin-inline:auto}
+#briefing .read{max-width:none}
+.opener{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px 26px;align-items:center;margin-bottom:26px}
+.opener svg{width:150px;height:150px}
+.opener h2{font-size:clamp(2.1rem,5.6vw,3.3rem);line-height:1.02;margin:6px 0 12px}
+.opener .dek{font:400 1.3rem/1.4 var(--serif);margin:0}
+.story .tale{font:400 1.2rem/1.65 var(--serif)}
+.story .tale>p{margin:0 0 1.05em}
+.story .tale>.num{margin:1.6em 0}
+.story .tale>p:first-child::first-letter{font:800 3.9em/.8 var(--head);float:left;padding:.06em .09em 0 0;color:var(--green)}
+.story h3{font-size:1.7rem;margin:1.5em 0 .5em}
+.story .fold{margin:0 0 1.4em;font:400 1.125rem/1.55 var(--body)}
+.story .fold summary{grid-template-columns:112px minmax(0,1fr) 20px}
+.story .fold summary>.small{grid-column:2;grid-row:2}
+.story .fold summary::after{grid-column:3;grid-row:1/3}
+.num{background:var(--wheat);color:var(--on-wheat);border-radius:10px;padding:20px 24px;margin:1.6em 0}
+.num b{display:block;font:800 clamp(2.1rem,7vw,3.1rem)/1.02 var(--head);margin-bottom:8px;text-wrap:balance}
+.num span{display:block;font-size:1.1rem;line-height:1.45}
+.think{background:var(--good);border-radius:10px;padding:20px 24px;margin:2em 0 0}
+.think h3{font-size:1.32rem;margin:0 0 6px}
+.think p{margin:0;font-size:1.14rem}
+.heart{font:400 1.2rem/1.5 var(--serif);margin-bottom:16px}
+.panel details summary{cursor:pointer;font-weight:700;min-height:44px;display:list-item;padding:9px 0}
+a.word{color:inherit;text-decoration:underline dotted 2px;text-decoration-color:var(--green);text-underline-offset:4px;cursor:help}
+a.word:hover{background:var(--good)}
+#explain{position:absolute;z-index:12;width:min(360px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:2px solid var(--green);border-radius:10px;padding:14px 16px;box-shadow:0 8px 28px rgba(0,0,0,.28);font-size:1.05rem}
+#explain h3{margin:0 44px 6px 0}
+#explain .shut{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;font-size:1.5rem;line-height:1;border-radius:6px}
+dl.wordlist{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px 28px}
+dl.wordlist dt{font-weight:700}
+dl.wordlist dd{margin:0}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--page);padding:12px 18px;border-radius:8px;opacity:0;pointer-events:none;transition:.25s;z-index:20;max-width:min(92vw,520px);width:max-content;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* Start page */
+.lead{font-size:1.12rem;margin-top:12px;max-width:60ch}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:16px;list-style:none;margin:28px 0 0;padding:0}
+.areas a{display:flex;flex-direction:column;justify-content:center;gap:6px;height:100%;min-height:150px;padding:20px 24px;border-radius:10px;background:var(--card);border:2px solid var(--line);color:var(--ink);text-decoration:none}
+.areas b{font:800 clamp(1.7rem,6vw,2.6rem)/1.05 var(--head)}
+.areas a[href="#today"]{background:var(--wheat);border-color:var(--wheat);color:var(--on-wheat)}
+.areas a:hover{border-color:var(--green)}
+/* Lock */
+#lock{padding:9vh 0 60px}
+#lock form{max-width:420px;margin-top:24px;display:grid;gap:12px}
+#lock .tick{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:400;cursor:pointer}
+#lock .tick input{width:22px;min-height:22px;height:22px;margin:0;flex:none}
+#lock .btn{justify-content:center;min-height:48px}
+.locked nav,.locked header,.locked main,.locked #back,.locked footer{display:none}
+/* Cite */
+.ask{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end;margin-top:22px}
+.ask .btn{min-height:48px}
+.ask input{min-height:48px}
+.made{font-size:1.14rem;overflow-wrap:anywhere;margin:0 0 14px}
+.parts{display:grid;gap:14px}
+.part{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 16px;align-items:end}
+.part p{padding:9px 12px;border-radius:6px;margin:0;font-size:1rem;background:var(--bad);align-self:end}
+.part.yes p{background:var(--good)}
+.part .fixed{min-height:44px;padding:9px 0;overflow-wrap:anywhere;font-weight:400}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:15}
+.finish{background:var(--wheat);color:var(--on-wheat);border-radius:10px;padding:26px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.finish svg{width:110px;height:110px}
+.finish>div{flex:1 1 260px}
+.finish .btn{background:#12301f;color:#fff}
+@media(max-width:760px){
+  .opener{grid-template-columns:minmax(0,1fr)}
+  .opener svg{width:92px;height:92px;grid-row:1}
+  .story .tale{font-size:1.16rem;line-height:1.6}
+  .story .fold summary{grid-template-columns:minmax(0,1fr) 20px}
+  .story .fold summary .side{justify-self:start}
+  .story .fold summary .ft{grid-column:1;grid-row:2}
+  .story .fold summary>.small{grid-column:1;grid-row:3}
+  .story .fold summary::after{grid-column:2;grid-row:1/4}
+  body{font-size:17px}
+  header{padding:22px 0 24px}
+  header .top,.two,.form{grid-template-columns:minmax(0,1fr)}
+  header .top{gap:20px}
+  .fold summary{grid-template-columns:auto minmax(0,1fr) 20px;padding:12px}
+  .fold summary .ft{grid-column:1/3;grid-row:2}
+  .fold summary>.small{grid-column:2;grid-row:1}
+  .fold summary::after{grid-column:3;grid-row:1/3}
+  .filters{grid-template-columns:1fr 1fr}
+  .filters>:last-child{grid-column:1/-1}
+  .filters>:first-child{grid-column:1/-1}
+  nav .wrap{padding:0;display:grid;grid-template-columns:repeat(5,auto)}
+  nav a{padding:10px 4px;justify-content:center;font-size:.94rem}
+  .panel{padding:16px}
+  .ask,.part{grid-template-columns:minmax(0,1fr)}
+  .ask .btn{justify-content:center}
+  .areas{gap:12px}
+  .areas a{min-height:130px;padding:16px}
+  .farm{grid-auto-rows:84px}
+  .plot{padding:5px}
+  .plot b,.plot span{font-size:.84rem;padding:1px 4px}
+  .plot svg{width:32px;height:32px;top:1px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{nav,header,.row,#toast,#sky,.filters{display:none!important}.panel{break-inside:avoid;border-color:#999}}
+</style>
+</head>
+<body class="locked">
+<p class="wrap lead" id="lock-wait" role="status" hidden>Loading</p>
+<div id="lock" hidden><div class="wrap"><h1>Farm policy briefing</h1><p class="lead">This app is private. Enter the password to open it.</p>
+<form><label for="lock-pass">Password<input id="lock-pass" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="lock-err"></label>
+<label class="tick"><input id="lock-show" type="checkbox"> Show the password</label><label class="tick"><input id="lock-keep" type="checkbox" checked> Remember it on this device</label>
+<p id="lock-err" class="warn" role="alert" hidden></p><button class="btn" id="lock-go">Open the app</button></form></div></div>
+<nav aria-label="Main"><div class="wrap" id="nav"></div></nav>
+<header id="top"></header>
+<main class="wrap" id="main"></main>
+<div class="wrap" id="back" style="padding-bottom:30px" hidden><a class="btn alt" href="#home">Back to the start page</a></div>
+<footer class="wrap small soft" id="foot" hidden><p>From Spero, a debate club. This site is not connected with Stoa or any government agency. Your points and cards are saved only in this browser. Facts are checked with AI help, so open the original source before you use a card in a round.</p></footer>
+<div id="explain" role="dialog" aria-labelledby="explain-t" tabindex="-1" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="sky" hidden aria-hidden="true"></canvas>
+<script src="cite.js"></script>
+<script>
+const startApp = readLive => {
+const $ = id => document.getElementById(id);
+const B = window.BRIEFING;
+if (!window.claude) $('foot').hidden = false;
+if (!B) { $('main').textContent = 'The briefing did not load. Check your connection and reload the page.'; throw new Error('evidence.js did not load'); }
+const el = (tag, props, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'on') for (const [e, f] of Object.entries(v)) n.addEventListener(e, f);
+    else if (k === 'svg') n.append(...new DOMParser().parseFromString(v, 'image/svg+xml').childNodes);
+    else if (k === 'text') n.textContent = v;
+    else n.setAttribute(k, v === true ? '' : v);
+  }
+  n.append(...kids.flat().filter(x => x != null && x !== false));
+  return n;
+};
+const pad = n => String(n).padStart(2, '0');
+const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const today = () => iso(new Date());
+const nice = s => /^\d{4}-\d\d-\d\d$/.test(s || '') ? new Date(s + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'}) : String(s || '');
+const safe = u => /^https:\/\//.test(u || '') ? u : null;
+const link = (u, t) => safe(u) ? el('a', {href: u, target: '_blank', rel: 'noopener'}, t || u) : document.createTextNode(t || u || '');
+const SIDE = {aff: 'Affirmative', neg: 'Negative', both: 'Both sides'};
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Stickers: one per day */
+const svg = s => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><g stroke="#12301f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">${s}</g></svg>`;
+const ART = [
+ ['Red barn', '<path d="M8 28 20 12h24l12 16v28H8z" fill="#d23b22"/><path d="M4 30 19 9h26l15 21" fill="none"/><path d="M24 56V36h16v20z" fill="#fff"/><path d="m24 36 16 20m0-20L24 56" fill="none"/><path d="M28 18h8v8h-8z" fill="#fff"/>'],
+ ['Ear of corn', '<path d="M32 5c10 8 12 28 5 45H27C20 33 22 13 32 5z" fill="#f6c531"/><path d="M25 19h14M23 28h18M24 37h16M32 6v42" fill="none"/><path d="M30 59C14 54 9 40 13 26c10 6 16 17 17 33zM34 59c16-5 21-19 17-33-10 6-16 17-17 33z" fill="#3f9a56"/>'],
+ ['Storm umbrella', '<path d="M6 34a26 26 0 0 1 52 0c-5-5-9-5-13 0-4-5-9-5-13 0-4-5-9-5-13 0-4-5-8-5-13 0z" fill="#d23b22"/><path d="M32 8V4M32 33v19a6 6 0 0 0 12 0" fill="none"/><path d="M13 44l-3 7M23 45l-3 7M54 42l-2 6" stroke="#3b82b8" fill="none"/>'],
+ ['Covered bridge', '<path d="M4 50c8-6 16 6 28 0s20 6 28 0v10H4z" fill="#6fb3dc"/><path d="M8 26h48v22H44V36H20v12H8z" fill="#d23b22"/><path d="M4 27 14 12h36l10 15z" fill="#7a5334"/><path d="M4 48h56" fill="none"/>'],
+ ['Grain ship', '<path d="M3 48c10-5 18 5 29 0s20 5 29 0v12H3z" fill="#6fb3dc"/><path d="M6 36h52l-7 14H14z" fill="#1f6b3f"/><path d="M12 25h11v11H12zM24 25h11v11H24z" fill="#f6c531"/><path d="M39 14h13v22H39z" fill="#fff"/><path d="M42 20h7" fill="none"/>'],
+ ['Apple basket', '<circle cx="21" cy="25" r="9" fill="#d23b22"/><circle cx="43" cy="25" r="9" fill="#8bbf3f"/><circle cx="32" cy="20" r="9" fill="#d23b22"/><path d="M32 11c0-4 3-6 6-6" fill="none"/><path d="M8 31h48l-6 27H14z" fill="#d9a35b"/><path d="M11 41h42M13 50h38M24 31l2 27M40 31l-2 27" fill="none"/>'],
+ ['Grocery bag', '<path d="M19 26 14 10l8-4 8 20z" fill="#e0a95a"/><circle cx="37" cy="19" r="8" fill="#d23b22"/><path d="M44 26c-2-9 2-16 10-19 2 8-1 15-6 19z" fill="#3f9a56"/><path d="M11 25h42l-3 34H14z" fill="#d9b98a"/><path d="M23 34a9 9 0 0 0 18 0" fill="none"/>'],
+ ['Pond duck', '<path d="M3 50c9-5 18 5 29 0s20 5 29 0v10H3z" fill="#6fb3dc"/><path d="M12 38c8 4 14 0 17-6-6-14 12-23 19-11 3 6 0 10-3 14 9 8 1 17-11 17-14 0-22-4-22-14z" fill="#f6c531"/><path d="m49 21 11 3-10 5z" fill="#ef7d2d"/><circle cx="41" cy="21" r="1.6" fill="#12301f"/>'],
+ ['Fuel pump', '<path d="M10 58V12a5 5 0 0 1 5-5h20a5 5 0 0 1 5 5v46z" fill="#1f6b3f"/><path d="M16 14h18v13H16z" fill="#fff"/><path d="M40 32h5v15a5 5 0 0 0 10 0V22l-8-9" fill="none"/><path d="M25 33c8 6 7 14 0 18-7-4-8-12 0-18z" fill="#f6c531"/><path d="M6 58h38" fill="none"/>'],
+ ['Dairy cow', '<path d="M12 18C4 16 3 24 13 26M52 18c8-2 9 6-1 8" fill="#fff"/><path d="M20 14c-4-2-5-6-3-9M44 14c4-2 5-6 3-9" fill="none"/><path d="M13 14c10-5 28-5 38 0 2 14-3 24-5 32H18c-2-8-7-18-5-32z" fill="#fff"/><path d="M13 14c6-3 11-4 15-4 1 10-4 17-12 19-3-6-4-10-3-15z" fill="#12301f"/><ellipse cx="32" cy="48" rx="16" ry="11" fill="#f3a9a0"/><circle cx="26" cy="47" r="2" fill="#12301f"/><circle cx="38" cy="47" r="2" fill="#12301f"/><circle cx="42" cy="26" r="2" fill="#12301f"/><circle cx="23" cy="22" r="2.4" fill="#fff"/>'],
+ ['Crop duster', '<path d="M10 27 6 14h8l7 10h26c7 0 11 3 11 8s-5 8-12 8H24C16 40 11 34 10 27z" fill="#f6c531"/><path d="M32 24c1-6 4-8 8-8s6 3 7 8z" fill="#fff"/><path d="M24 32h20l3 6H21z" fill="#d23b22"/><path d="M60 22v20" fill="none"/><circle cx="42" cy="45" r="4" fill="#12301f"/><path d="m20 46-5 4M28 47l-6 6M13 54l-5 4M24 57l-6 4" stroke="#3b82b8" fill="none"/>'],
+];
+const RIBBON = ['Blue ribbon', '<path d="m22 36-8 24 11-5 7 6 7-6 11 5-8-24z" fill="#2f6fb0"/><circle cx="32" cy="24" r="19" fill="#4b94d6"/><circle cx="32" cy="24" r="12" fill="#fff"/><path d="m29 20 4-3v14" fill="none"/>'];
+const GROW = [['#3f9a56','#2f7f45'],['#e3ae1f','#c79312'],['#5ba83f','#468a2f'],['#c98f2b','#ac7620'],['#2f7f6b','#236655'],['#8bbf3f','#6d9c2c'],['#d8b52c','#b99719'],['#3b8f8f','#2b7474'],['#a9b833','#8a9824'],['#4e9a4a','#3a7d38'],['#b7a52a','#94851d']];
+
+/* Progress: every entry is a plain "done" mark, so two devices can be merged safely */
+const KEY = 'farm-briefing-1';
+const blank = () => ({got: {}, src: {}, quiz: {}, days: {}, news: {}, act: {}, cuts: {}});
+const tidy = o => { const b = blank(); for (const k in b) if (o && o[k] && typeof o[k] === 'object') b[k] = {...o[k]}; return b; };
+let S = blank();
+try { S = tidy(JSON.parse(localStorage.getItem(KEY))); } catch {}
+let remote = null, saveT = 0, canStore = true;
+const save = () => {
+  touched = true;
+  S.act[today()] = 1;
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { canStore = false; }
+  score(); push();
+};
+const push = () => {
+  if (!remote) return;
+  clearTimeout(saveT);
+  saveT = setTimeout(async () => { try { await remote.set(JSON.parse(JSON.stringify(S))); } catch {} }, 1500);
+};
+const mergeIn = d => {
+  const r = tidy(d); let changed = false;
+  for (const k in r) for (const id in r[k]) {
+    const a = S[k][id], b = r[k][id];
+    if (a === undefined || (k === 'cuts' && (b.t || 0) > (a.t || 0))) { S[k][id] = JSON.parse(JSON.stringify(b)); changed = true; }
+  }
+  return changed;
+};
+
+/* Live rows from the shared database lie on top of the evidence file */
+const live = {words: [], news: null, cards: {}, checked: null, state: 'waiting'};
+const news = () => {
+  const m = new Map(B.news.map(n => [n.id, n]));
+  (live.news || []).forEach(n => m.set(n.id, {...(m.get(n.id) || {}), ...n}));
+  return [...m.values()].filter(n => n.title && n.status !== 'removed').sort((a, b) => (b.added + b.date).localeCompare(a.added + a.date));
+};
+const text = v => typeof v === 'string' && v.trim() !== '';
+const whole = c => { const s = c.source || B.sources[c.src]; return text(c.tag) && text(c.para) && text(c.read) && c.para.includes(c.read) && !!SIDE[c.side] && !!B.days[c.day - 1] && !!s && ['authors', 'quals', 'title', 'pub', 'date', 'url', 'accessed'].every(k => text(s[k])); };
+const cards = () => {
+  const m = new Map(B.cards.map(c => [c.id, c]));
+  Object.entries(live.cards).forEach(([id, c]) => { const x = {...(m.get(id) || {}), ...c, id}; if (whole(x)) m.set(id, x); });
+  return [...m.values()];
+};
+const srcOf = c => c.source || B.sources[c.src];
+const checked = () => live.checked && live.checked > B.checked ? live.checked : B.checked;
+
+const LV = [[0, 'Seed'], [100, 'Sprout'], [300, 'Seedling'], [600, 'Full bloom'], [1000, 'Harvest'], [1500, 'Blue ribbon']];
+const cutsList = () => Object.entries(S.cuts).filter(([, c]) => !c.gone).map(([id, c]) => ({id, ...c})).sort((a, b) => b.t - a.t);
+const points = () => {
+  const n = o => Object.keys(o).length;
+  let right = 0;
+  B.days.forEach(d => d.quiz.forEach((q, i) => { if (S.quiz[d.n + '-' + i] === q.a) right++; }));
+  return n(S.got) * 10 + n(S.src) * 5 + n(S.news) * 5 + right * 10 + cutsList().length * 30 + n(S.days) * 50;
+};
+const streak = () => {
+  const d = new Date(); let n = 0;
+  if (!S.act[iso(d)]) d.setDate(d.getDate() - 1);
+  while (S.act[iso(d)]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+};
+const N = B.days.length, art = k => ART[k] || RIBBON;
+const nextDay = () => (B.days.find(d => !S.days[d.n]) || {}).n;
+const allDone = () => !nextDay();
+
+let toastT = 0;
+const toast = t => { const n = $('toast'); n.textContent = t; n.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => n.classList.remove('on'), 3400); };
+const cheer = (pts, kind) => { const a = B.cheers[kind]; toast('+' + pts + ' points. ' + a[Math.floor(Math.random() * a.length)]); };
+
+/* Fireworks */
+let raf = 0;
+const fireworks = (bursts = 9) => {
+  if (calm) return;
+  const c = $('sky'), g = c.getContext('2d'), r = Math.min(devicePixelRatio || 1, 2);
+  c.hidden = false; c.width = innerWidth * r; c.height = innerHeight * r; g.setTransform(r, 0, 0, r, 0, 0);
+  cancelAnimationFrame(raf);
+  const col = ['#f6c531', '#d23b22', '#3f9a56', '#4b94d6', '#ffffff', '#ef7d2d'];
+  let bits = [], fired = 0; const t0 = performance.now(); let last = t0;
+  const step = now => {
+    const dt = Math.min((now - last) / 16.7, 3); last = now;
+    if (fired < bursts && now - t0 > fired * 330) {
+      fired++;
+      const x = innerWidth * (.14 + Math.random() * .72), y = innerHeight * (.12 + Math.random() * .42), k = col[fired % col.length], k2 = col[(fired + 2) % col.length];
+      for (let i = 0; i < 74; i++) { const a = i / 74 * 6.283, v = (i % 3 + 2.2) * (.8 + Math.random() * .5); bits.push({x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, l: 1, k: i % 2 ? k : k2}); }
+    }
+    g.clearRect(0, 0, innerWidth, innerHeight);
+    bits = bits.filter(b => b.l > 0);
+    for (const b of bits) {
+      b.x += b.vx * dt; b.y += b.vy * dt; b.vy += .05 * dt; b.vx *= .985; b.l -= .013 * dt;
+      g.globalAlpha = Math.max(b.l, 0); g.fillStyle = b.k; g.beginPath(); g.arc(b.x, b.y, 3, 0, 7); g.fill();
+      g.strokeStyle = b.k; g.lineWidth = 1.6; g.beginPath(); g.moveTo(b.x, b.y); g.lineTo(b.x - b.vx * 4, b.y - b.vy * 4); g.stroke();
+    }
+    if (fired < bursts || bits.length) raf = requestAnimationFrame(step); else { g.clearRect(0, 0, innerWidth, innerHeight); c.hidden = true; }
+  };
+  raf = requestAnimationFrame(step);
+};
+
+/* Navigation */
+const TABS = [['today', 'Today'], ['evidence', 'Evidence'], ['my-cards', 'My cards'], ['rules', 'Rules'], ['stickers', 'Stickers']];
+/* Start page choices. Learn is everything in TABS. The others are blank until they are built */
+const AREAS = [['today', 'Learn', 'Stories, evidence and quizzes'], ['research', 'Research', 'Coming soon'], ['brief', 'Brief', 'Coming soon'], ['cite', 'Cite', 'Turn a web address into a citation'], ['coaching', 'Coaching', 'Coming soon'], ['library', 'Library', 'Coming soon']];
+const isLearn = () => view !== 'home' && !AREAS.slice(1).some(a => a[0] === view);
+let view = 'today', dayN = null, pinned = 1, touched = false, redrawMine = null;
+const route = () => {
+  const h = location.hash.slice(1), m = /^day-(\d+)$/.exec(h);
+  if (m && B.days[m[1] - 1]) { view = 'today'; dayN = +m[1]; }
+  else if (!h || h === 'home' || AREAS.slice(1).some(a => a[0] === h)) { view = h || 'home'; dayN = null; }
+  else { view = h === 'words' || TABS.some(t => t[0] === h) ? h : 'today'; dayN = null; }
+  pin();
+};
+const pin = () => { const doy = Math.floor((new Date(today() + 'T12:00') - new Date(2026, 0, 1)) / 864e5); pinned = dayN || nextDay() || doy % N + 1; };
+const nav = () => {
+  const un = news().filter(n => !S.news[n.id]).length;
+  $('nav').replaceChildren(...TABS.map(([id, t]) => el('a', {href: '#' + id, 'aria-current': view === id && 'page'}, t,
+    id === 'today' && un ? el('span', {class: 'badge', 'aria-label': un + ' unread updates'}, String(un)) : null)));
+};
+const openDay = n => { location.hash = 'day-' + n; requestAnimationFrame(() => { const b = $('briefing'); if (b) b.scrollIntoView({behavior: calm ? 'auto' : 'smooth'}); }); };
+const score = () => {
+  nav();
+  const p = points(), i = LV.findLastIndex(l => p >= l[0]), nx = LV[i + 1];
+  const head = $('top');
+  head.hidden = view !== 'today' && view !== 'stickers';
+  if (!head.firstChild) {
+    head.append(el('div', {class: 'wrap top'},
+      el('div', {}, el('h1', {}, 'Farm policy briefing'), el('p', {class: 'res'}, B.resolution), el('a', {class: 'start', id: 'start', on: {click: e => { e.preventDefault(); openDay(+$('start').dataset.n); }}}), el('dl', {class: 'stats', id: 'stats'}), el('div', {class: 'bar'}, el('i', {id: 'bar'})), el('p', {id: 'lvl', class: 'small'})),
+      el('div', {class: 'farm', id: 'farm', role: 'group', 'aria-label': N + ' days of reading. Finish a day to grow its field.'})));
+    B.days.forEach((d, k) => $('farm').append(el('button', {class: 'plot', id: 'plot-' + d.n, style: `--a:${[0, 90, 45, 0, 135, 90, 0, 45, 90, 0, 135][k % 11]}deg;--c1:${GROW[k % GROW.length][0]};--c2:${GROW[k % GROW.length][1]}`, on: {click: () => openDay(d.n)}})));
+  }
+  const st = streak();
+  $('stats').replaceChildren(...[['points', p], [st === 1 ? 'day of study' : 'days in a row', st], [`of ${N} days read`, Object.keys(S.days).length]].map(([t, v]) => el('div', {}, el('dt', {}, t), el('dd', {}, String(v)))));
+  $('bar').style.width = (nx ? (p - LV[i][0]) / (nx[0] - LV[i][0]) * 100 : 100) + '%';
+  $('lvl').textContent = 'Level: ' + LV[i][1] + (nx ? `. ${nx[0] - p} points to ${nx[1]}.` : '. Top level reached.');
+  const nd = nextDay(), go = nd || pinned;
+  $('start').dataset.n = go; $('start').href = '#day-' + go;
+  $('start').textContent = !nd ? `Review Day ${go}` : nd === 1 ? 'Start Day 1' : `Go to Day ${nd}`;
+  B.days.forEach((d, k) => {
+    const b = $('plot-' + d.n), done = !!S.days[d.n];
+    b.classList.toggle('done', done); b.classList.toggle('next', d.n === nd);
+    b.replaceChildren(el('b', {}, 'Day ' + d.n + (d.n === nd ? ', next' : '')), document.createElement('br'), el('span', {}, d.short || d.title));
+    b.setAttribute('aria-label', `Day ${d.n}: ${d.title}. ${done ? 'Finished' : d.n === nd ? 'Next to read' : 'Not read yet'}`);
+    if (done) b.append(...new DOMParser().parseFromString(svg(art(k)[1]), 'image/svg+xml').childNodes);
+  });
+};
+
+/* Hard words: the first use in each box opens a short explanation */
+const gloss = () => { const m = new Map(B.words.map(w => [w.term.toLowerCase(), w])); live.words.forEach(w => m.set(w.term.toLowerCase(), w)); return [...m.values()]; };
+let lookup = null, finder = null;
+const buildFinder = () => {
+  lookup = new Map();
+  gloss().forEach(w => [w.term, ...(w.also || [])].forEach(x => lookup.set(x.toLowerCase(), w)));
+  const esc = [...lookup.keys()].sort((a, b) => b.length - a.length).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s+'));
+  finder = new RegExp('(?<![\\w$-])(' + esc.join('|') + ')(?![\\w])', 'gi');
+};
+const shutWord = back => { const p = $('explain'); if (p.hidden) return; p.hidden = true; if (back && p.from && p.from.isConnected) p.from.focus({preventScroll: true}); };
+const showWord = (w, a) => {
+  const p = $('explain'), box = a.getClientRects()[0];
+  p.from = a;
+  p.replaceChildren(el('button', {class: 'shut', type: 'button', 'aria-label': 'Close', on: {click: () => shutWord(true)}}, '\u00d7'), el('h3', {id: 'explain-t'}, w.term), el('p', {}, w.def), el('p', {class: 'small'}, el('a', {href: '#words', on: {click: () => shutWord()}}, 'See the whole word list')));
+  p.hidden = false;
+  const h = p.offsetHeight, below = box.bottom + h + 14 < innerHeight;
+  p.style.left = Math.max(12, Math.min(box.left, document.documentElement.clientWidth - p.offsetWidth - 12)) + scrollX + 'px';
+  p.style.top = (below ? box.bottom + 8 : Math.max(60, box.top - h - 8)) + scrollY + 'px';
+  p.focus({preventScroll: true});
+};
+/* Plain-looking short forms count only when written in capitals, so "card" or "it" is never caught by accident */
+const caps = x => /^[A-Z0-9][A-Z0-9./-]+$/.test(x);
+const linkWords = root => {
+  if (!finder) buildFinder();
+  root.querySelectorAll('.panel, .read, .warn, .res').forEach(box => {
+    const up = box.closest('[data-w]'), fold = box.closest('.fold');
+    if (up && (up === box || !fold || !up.contains(fold))) return;
+    box.dataset.w = 1;
+    const seen = new Set(), walk = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), nodes = [];
+    while (walk.nextNode()) { const n = walk.currentNode; if (!n.parentElement.closest('a, button, label, input, textarea, select, summary, .cite, .side, .cardhead, dl.terms dt, .checks, .form')) nodes.push(n); }
+    nodes.forEach(n => {
+      const s = n.data, out = []; let last = 0;
+      for (const m of s.matchAll(finder)) {
+        const w = lookup.get(m[1].toLowerCase().replace(/\s+/g, ' '));
+        if (!w || seen.has(w.term)) continue;
+        const form = [w.term, ...(w.also || [])].find(x => x.toLowerCase() === m[1].toLowerCase().replace(/\s+/g, ' '));
+        if (caps(form) && m[1] !== form) continue;
+        seen.add(w.term);
+        out.push(s.slice(last, m.index), el('a', {class: 'word', role: 'button', href: '#words', 'aria-haspopup': 'dialog', on: {click: e => { e.preventDefault(); showWord(w, e.currentTarget); }, keydown: e => { if (e.key === ' ') { e.preventDefault(); showWord(w, e.currentTarget); } }}}, m[0]));
+        last = m.index + m[0].length;
+      }
+      if (out.length) n.replaceWith(...out, s.slice(last));
+    });
+  });
+};
+addEventListener('keydown', e => { if (e.key === 'Escape') shutWord(true); });
+addEventListener('pointerdown', e => { if (!$('explain').contains(e.target) && !e.target.closest('a.word')) shutWord(); });
+const wordsView = () => {
+  const inp = el('input', {id: 'w-q', type: 'search', placeholder: 'tariff'}), out = el('div', {});
+  const draw = () => {
+    const q = inp.value.trim().toLowerCase(), all = gloss().filter(w => !q || [w.term, ...(w.also || []), w.def].join(' ').toLowerCase().includes(q)), groups = [...new Set(all.map(w => w.group || 'New words'))];
+    out.replaceChildren(...(all.length ? groups.map(g => el('section', {}, el('h2', {}, g), el('dl', {class: 'wordlist'}, all.filter(w => (w.group || 'New words') === g).sort((a, b) => a.term.localeCompare(b.term)).map(w => el('div', {}, el('dt', {}, w.term), el('dd', {}, w.def)))))) : [el('p', {}, 'No match. Try a shorter word.')]));
+  };
+  inp.addEventListener('input', draw); draw();
+  return [el('section', {}, el('h2', {}, 'Word list'), el('p', {class: 'soft'}, 'Laws, agencies and debate words in plain English.'), el('label', {for: 'w-q', style: 'max-width:420px'}, 'Find a word', inp)), out];
+};
+
+/* Evidence cards */
+const norm = s => String(s || '').replace(/\s+/g, ' ').trim();
+const citation = c => {
+  const s = srcOf(c);
+  return `${s.authors}. (${s.quals.replace(/\.$/, '')}.) "${s.title}." ${s.pub}. ${s.date}.${s.page ? ' Page ' + s.page + '.' : ''} ${s.url} Accessed ${s.accessed}.`;
+};
+const cardText = c => `${SIDE[c.side]}: ${c.tag}\n\n${citation(c)}\n\n"${c.para}"\n\nRead aloud: "${c.read}"\n${c.note ? `\nNote to self, do not read aloud: ${c.note}\n` : ''}`;
+const copy = async (text, btn) => {
+  const old = btn.textContent;
+  try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied'; }
+  catch { btn.textContent = 'Copy is blocked here. Select the text instead.'; }
+  setTimeout(() => { btn.textContent = old; }, 2200);
+};
+const quote = c => {
+  const i = c.para.indexOf(c.read), q = el('blockquote');
+  if (i < 0) q.append(c.para); else q.append(c.para.slice(0, i), el('mark', {}, c.read), c.para.slice(i + c.read.length));
+  return q;
+};
+const gotBtn = c => {
+  const b = el('button', {class: 'btn', type: 'button'});
+  const paint = () => { b.disabled = !!S.got[c.id]; b.textContent = S.got[c.id] ? 'Learned, 10 points' : 'I can explain this card'; };
+  b.addEventListener('click', () => { S.got[c.id] = 1; save(); paint(); cheer(10, 'card'); });
+  paint(); return b;
+};
+const cardBox = c => {
+  const s = srcOf(c), old = c.status === 'outdated';
+  return el('article', {class: 'panel', id: 'card-' + c.id},
+    el('div', {class: 'cardhead'}, el('span', {class: 'side ' + c.side}, SIDE[c.side]), el('span', {class: 'small soft'}, `Card ${c.id}. Last checked ${nice(c.checked)}.`)),
+    el('h3', {}, c.tag),
+    old ? el('p', {class: 'warn'}, el('b', {}, 'Out of date. Do not read this in a round. '), c.statusNote || '') : null,
+    quote(c),
+    el('p', {class: 'cite'}, el('b', {}, s.authors + '. '), s.quals.replace(/\.$/, '') + '. ', `"${s.title}." ${s.pub}. ${s.date}. ${s.page ? 'Page ' + s.page + '. ' : ''}`, link(s.url), ` Accessed ${s.accessed}.`),
+    c.plain ? el('p', {class: 'read'}, el('b', {}, 'In plain words: '), c.plain) : null,
+    c.note ? el('p', {class: 'warn'}, el('b', {}, 'Careful: '), c.note) : null,
+    c.use ? el('p', {class: 'read'}, el('b', {}, 'When to use it: '), c.use) : null,
+    el('div', {class: 'row', style: 'margin-top:14px'}, old ? null : gotBtn(c), old ? null : pickBtn(c.id), el('button', {class: 'btn alt', type: 'button', on: {click: e => copy(cardText(c), e.currentTarget)}}, 'Copy card')));
+};
+const leadBox = l => {
+  const mark = el('button', {class: 'btn alt', type: 'button'});
+  const paint = () => { mark.disabled = !!S.src[l.id]; mark.textContent = S.src[l.id] ? 'Read, 5 points' : 'I read this source'; };
+  mark.addEventListener('click', () => { S.src[l.id] = 1; save(); paint(); cheer(5, 'source'); });
+  paint();
+  return el('article', {class: 'panel'},
+    el('div', {class: 'cardhead'}, el('span', {class: 'side ' + l.side}, SIDE[l.side]), el('span', {class: 'small soft'}, l.kind)),
+    el('h3', {}, link(l.url, l.title)),
+    el('p', {class: 'cite', style: 'margin-top:6px'}, `${l.authors}. ${l.quals}. ${l.pub}. ${l.date}. Accessed ${l.accessed}.`),
+    el('p', {class: 'read'}, l.gist),
+    el('div', {class: 'row'}, mark, el('button', {class: 'btn alt', type: 'button', on: {click: () => { prefill(l); location.hash = 'my-cards'; }}}, 'Cut a card from this')));
+};
+/* Print list: kept on this device */
+const PK = KEY + '-print';
+let picks = [];
+try { const a = JSON.parse(localStorage.getItem(PK) || '[]'); if (Array.isArray(a)) picks = a.filter(x => typeof x === 'string'); } catch {}
+const pickable = () => new Map([...cards(), ...cutsList().map(c => ({...c, source: c}))].map(c => [c.id, c]));
+const picked = () => { const m = pickable(), o = {aff: 0, neg: 1, both: 2}; return picks.map(id => m.get(id)).filter(c => c && c.status !== 'outdated').sort((a, b) => o[a.side] - o[b.side]); };
+const setPicks = a => { picks = a; try { localStorage.setItem(PK, JSON.stringify(a)); } catch {} document.querySelectorAll('.tray').forEach(t => t.paint()); document.querySelectorAll('.pick').forEach(b => b.paint()); };
+const pickBtn = id => {
+  const b = el('button', {class: 'btn alt pick', type: 'button', on: {click: () => setPicks(picks.includes(id) ? picks.filter(x => x !== id) : [...picks, id])}});
+  b.paint = () => { b.textContent = picks.includes(id) ? 'Remove from print list' : 'Add to print list'; };
+  b.paint(); return b;
+};
+const tray = () => {
+  const n = el('b', {role: 'status'}), s = saveBtn(picked, 'My debate evidence'), c = el('button', {class: 'btn alt', type: 'button', on: {click: () => setPicks([])}}, 'Clear the list'), t = el('div', {class: 'tray'}, n, el('div', {class: 'row'}, s, c));
+  t.paint = () => { const k = picked().length; n.textContent = k ? `Print list: ${k} ${k === 1 ? 'card' : 'cards'}` : 'Print list is empty. Open a card and choose "Add to print list."'; t.lastChild.hidden = !k; };
+  t.paint(); return t;
+};
+let dl = null;
+const printable = (list, name) => {
+  const e = s => String(s).replace(/[&<>"]/g, m => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[m]));
+  return `<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>${e(name)}</title><style>body{font:12pt/1.45 Georgia,serif;max-width:7in;margin:.6in auto}article{break-inside:avoid;margin:0 0 28pt}h2{font-size:14pt;margin:0 0 4pt}mark{background:#ffe98f;text-decoration:underline}p{margin:5pt 0;overflow-wrap:anywhere}</style><h1>${e(name)}</h1><p>The full paragraph is printed. Read aloud only the underlined part, or the whole paragraph.</p>` +
+    list.map(c => { const i = c.para.indexOf(c.read); return `<article><h2>${e(SIDE[c.side])}: ${e(c.tag)}</h2><p>${e(citation(c))}</p><p>&ldquo;${i < 0 ? e(c.para) : e(c.para.slice(0, i)) + '<mark>' + e(c.read) + '</mark>' + e(c.para.slice(i + c.read.length))}&rdquo;</p>${c.note ? `<p><i>Note to self, do not read aloud: ${e(c.note)}</i></p>` : ''}</article>`; }).join('') + '</html>';
+};
+const newest = list => { const m = new Map(cards().map(c => [c.id, c])); return list.map(c => m.get(c.id) || c).filter(c => c.status !== 'outdated'); };
+const saveBtn = (get, name, label = 'Save a file to print') => {
+  const b = el('button', {class: 'btn alt savefile', type: 'button', hidden: !dl && !!window.claude}, label);
+  b.addEventListener('click', async () => {
+    const data = printable(newest(get()), name), filename = name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.html';
+    try {
+      if (dl) await dl.save({filename, data});
+      else { const a = el('a', {href: URL.createObjectURL(new Blob([data], {type: 'text/html'})), download: filename}); a.click(); }
+      b.textContent = 'Saved. Open the file and print it.';
+    } catch { b.textContent = 'Could not save. Use Copy card instead.'; }
+  });
+  return b;
+};
+
+/* Today */
+const newsBox = () => {
+  const all = news(), t = today(), fresh = all.filter(n => n.added === t), show = all.slice(0, Math.max(4, fresh.length)), rest = all.slice(show.length);
+  const item = n => {
+    const isNew = !S.news[n.id];
+    const b = el('button', {class: 'btn alt', type: 'button'});
+    const paint = () => { b.disabled = !!S.news[n.id]; b.textContent = S.news[n.id] ? 'Read' : 'Mark as read, 5 points'; };
+    const li = el('details', {}, el('summary', {}, isNew ? el('span', {class: 'new'}, 'New') : null, n.title), el('p', {class: 'small soft'}, nice(n.date)),
+      el('p', {class: 'read'}, n.gist), n.why ? el('p', {class: 'read'}, el('b', {}, 'For your rounds: '), n.why) : null,
+      el('p', {class: 'small'}, link(n.url, n.source || 'Source')),
+      el('div', {class: 'row'}, b, B.days[n.day - 1] ? el('a', {class: 'btn alt', href: '#day-' + n.day}, `Day ${n.day}: ${B.days[n.day - 1].title}`) : null));
+    b.addEventListener('click', () => { S.news[n.id] = 1; save(); paint(); const s = li.querySelector('.new'); if (s) s.remove(); cheer(5, 'news'); });
+    paint(); return el('li', {}, li);
+  };
+  const off = live.state === 'off';
+  return el('section', {id: 'news'}, el('h2', {}, fresh.length ? 'New today' : 'Latest changes'),
+    el('p', {class: 'soft read'}, fresh.length ? `Last checked ${nice(checked())}. ` : `Nothing new was added today. Last checked ${nice(checked())}. `,  'Tap a headline to read it.', off ? ` Live updates did not load. ${window.claude ? 'Sign in to Claude and reopen the page' : 'Check your connection and reload the page'} to get them.` : ''),
+    el('div', {class: 'panel'}, el('ul', {class: 'news'}, show.map(item)),
+      rest.length ? el('details', {}, el('summary', {}, `Older updates (${rest.length})`), el('ul', {class: 'news'}, rest.map(item))) : null));
+};
+const refs = t => {
+  const p = el('p', {});
+  String(t).split(/(\[d\d+[a-z](?:\s*,\s*d\d+[a-z])*\])/).forEach(x => {
+    const ids = x.match(/^\[/) ? x.match(/d\d+[a-z]/g) : null;
+    if (!ids) { p.append(x); return; }
+    ids.forEach((id, i) => p.append(i ? ', ' : '', el('a', {href: '#card-' + id, on: {click: e => { e.preventDefault(); const w = rowOf(id), c = w || $('card-' + id); if (w) w.open = true; if (c) c.scrollIntoView({behavior: calm ? 'auto' : 'smooth'}); }}}, 'card ' + id)));
+  });
+  return p;
+};
+const rowOf = id => document.querySelector(`.fold[data-c="${CSS.escape(id)}"]`);
+const rowTitle = c => c.status === 'outdated' ? 'Out of date: ' + c.tag : c.tag;
+const rich = s => String(s).split(/(\*\*.+?\*\*|\*.+?\*)/).filter(Boolean).map(x => x.startsWith('**') ? el('b', {}, x.slice(2, -2)) : x.startsWith('*') ? el('i', {}, x.slice(1, -1)) : x);
+const cardRow = c => foldRow(c.side, rowTitle(c), srcOf(c).pub.replace(/, Vol.*$/, '') + ', ' + year(srcOf(c).date), () => cardBox(new Map(cards().map(x => [x.id, x])).get(c.id) || c), c.id);
+const words = (...a) => a.flat(3).join(' ').split(/\s+/).length;
+const quizBox = (d, retry) => {
+  const box = el('div', {class: 'stack'});
+  d.quiz.forEach((q, i) => {
+    const key = d.n + '-' + i, wrap = el('div', {class: 'panel quiz'}, el('h3', {}, q.q));
+    let ans = retry ? undefined : S.quiz[key];
+    const btns = q.o.map((o, k) => el('button', {type: 'button', on: {click: () => {
+      ans = k; if (S.quiz[key] === undefined) { S.quiz[key] = k; save(); if (k === q.a) cheer(10, 'quiz'); }
+      paint();
+    }}}, o));
+    const why = el('p', {role: 'status'});
+    const paint = () => {
+      const done = ans !== undefined;
+      btns.forEach((b, k) => { b.disabled = done; b.className = done && k === q.a ? 'right' : done && k === ans ? 'wrong' : ''; });
+      why.textContent = done ? (ans === q.a ? 'Right. ' : 'Not this time. The green answer is right. ') + q.why : '';
+    };
+    wrap.append(...btns, why); paint(); box.append(wrap);
+  });
+  return box;
+};
+let clock = {left: 1200, on: 0};
+const timer = () => {
+  const t = el('b', {style: 'font-variant-numeric:tabular-nums'}), b = el('button', {class: 'btn alt', type: 'button'});
+  const paint = () => { t.textContent = clock.left > 0 ? Math.floor(clock.left / 60) + ':' + pad(clock.left % 60) + ' left' : '20 minutes done'; b.textContent = clock.on ? 'Pause timer' : clock.left < 1200 && clock.left > 0 ? 'Resume timer' : 'Start 20-minute timer'; };
+  const run = () => { clearInterval(clock.on); const end = Date.now() + clock.left * 1000; clock.on = setInterval(() => { clock.left = Math.max(0, Math.round((end - Date.now()) / 1000)); if (clock.left <= 0) { clearInterval(clock.on); clock.on = 0; toast('That is your 20 minutes for today.'); } paint(); }, 1000); };
+  b.addEventListener('click', () => { if (clock.on) { clearInterval(clock.on); clock.on = 0; } else { if (clock.left <= 0) clock.left = 1200; run(); } paint(); });
+  if (clock.on) run();
+  paint(); return el('div', {class: 'row'}, b, t);
+};
+const briefing = n => {
+  const d = B.days[n - 1], list = cards().filter(c => c.day === n), leads = B.leads.filter(l => l.day === n);
+  const st = d.story, used = new Set(), m1 = Math.max(3, Math.round(words(st.body.filter(x => x[0] !== 'card').map(x => x.slice(1))) / 170));
+  const end = el('section', {id: 'finish'});
+  const paintEnd = just => {
+    const done = S.days[n], k = n - 1, nx = nextDay();
+    end.replaceChildren(done
+      ? el('div', {class: 'finish'}, el('div', {svg: svg(art(k)[1]), style: 'flex:0 0 auto'}), el('div', {}, el('h2', {}, just ? `You earned the ${art(k)[0].toLowerCase()} sticker` : `Day ${n} is finished`),
+          el('p', {}, nx ? (just ? `50 points added and one more field is growing. Day ${nx} is ready for tomorrow.` : 'You can reread it any time.') : 'Every field is growing. Check back daily for updates, and reread one day at a time to stay sharp.'),
+          el('div', {class: 'row'}, nx ? el('a', {class: 'btn', href: '#day-' + nx}, `Go to Day ${nx}`) : null, el('a', {class: 'btn', href: '#stickers'}, 'See my stickers'))))
+      : el('button', {class: 'btn', type: 'button', on: {click: () => {
+          const left = d.quiz.filter((q, i) => S.quiz[n + '-' + i] === undefined).length;
+          if (left) { toast(`Answer ${left} more quiz ${left === 1 ? 'question' : 'questions'} to finish the day.`); $('quiz').scrollIntoView({behavior: calm ? 'auto' : 'smooth'}); return; }
+          S.days[n] = today(); save(); paintEnd(true); fireworks(allDone() ? 16 : 9); toast('Day ' + n + ' finished. 50 points.');
+        }}}, `Finish Day ${n}`));
+  };
+  paintEnd();
+  const quizWrap = el('div', {}, quizBox(d));
+  const part = ([k, x, y]) => {
+    if (k === 'h') return el('h3', {}, x);
+    if (k === 'num') return el('p', {class: 'num'}, el('b', {}, x), el('span', {}, y));
+    if (k === 'think') return el('div', {class: 'think'}, el('h3', {}, 'Talk about it'), el('p', {}, x));
+    if (k === 'card') { const c = list.find(c => c.id === x); used.add(x); return c ? cardRow(c) : null; }
+    return el('p', {}, rich(x));
+  };
+  const tale = el('div', {class: 'tale read'}, st.body.map(part)), extra = list.filter(c => !used.has(c.id));
+  const argue = (side, line, steps, ask) => el('div', {class: 'panel'}, el('h3', {}, el('span', {class: 'side ' + side}, SIDE[side])), el('p', {class: 'heart'}, line), el('p', {}, el('b', {}, 'Ask the other team: '), ask), el('details', {}, el('summary', {}, 'Build this argument with the cards'), refs(steps)));
+  return el('div', {id: 'briefing'},
+    el('section', {class: 'story'},
+      el('div', {class: 'opener'}, el('div', {}, el('p', {class: 'soft'}, `Day ${n}: ${d.title}`), el('h2', {}, st.head), el('p', {class: 'dek'}, st.dek)), el('div', {svg: svg(art(n - 1)[1]), 'aria-hidden': 'true'})),
+      el('p', {class: 'soft'}, `${allDone() ? 'You have read every day, so this is a review. ' : ''}Plan on 20 minutes: a ${m1}-minute story, ${list.length} pieces of evidence to open as you go, one outside source and a short quiz. Tap any word with a dotted line to see what it means.`),
+      el('div', {style: 'margin:0 0 28px'}, timer()),
+      tale),
+    extra.length ? el('section', {}, el('h2', {}, 'More evidence for this topic'), el('div', {class: 'stack'}, extra.map(cardRow))) : null,
+    el('section', {}, el('h2', {}, 'Now take a side'), el('p', {class: 'read'}, 'Try each side out loud, even the one you disagree with. In a tournament you will have to argue both.'),
+      el('div', {class: 'two'}, argue('aff', st.aff, d.aff, d.cx[0]), argue('neg', st.neg, d.neg, d.cx[1])),
+      el('p', {class: 'warn'}, el('b', {}, 'Common mistake: '), d.trap),
+      el('div', {class: 'row', style: 'margin-top:14px'}, saveBtn(() => list, `Farm policy evidence, day ${n}`, "Save today's evidence to print"))),
+    d.more ? el('section', {}, el('h2', {}, 'Names you will hear'), el('div', {class: 'panel stack'}, d.more.map(([a, b, u, s]) => el('div', {class: 'read'}, el('h3', {}, a), el('p', {}, b + ' ', link(u, 'Source: ' + s)))))) : null,
+    el('section', {}, el('h2', {}, 'Read one outside source'), el('p', {class: 'read'}, 'Pick the one that makes you curious and read it on its own site, for about five to eight minutes. Then try cutting your own quote from it.'), el('div', {class: 'stack'}, leads.map(l => foldRow(l.side, l.title, l.pub.split(',')[0] + ', ' + year(l.date), () => leadBox(l))))),
+    el('section', {id: 'quiz'}, el('h2', {}, 'Quick quiz', el('span', {class: 'small soft'}, ' (2 minutes)')), quizWrap,
+      S.days[n] ? el('button', {class: 'btn alt', type: 'button', style: 'margin-top:12px', on: {click: () => { quizWrap.replaceChildren(quizBox(d, true)); linkWords(quizWrap); }}}, 'Practice this quiz again') : null),
+    end);
+};
+const todayView = () => [newsBox(), briefing(pinned)];
+
+/* Library */
+const year = s => (String(s).match(/\b20\d\d\b/g) || ['']).pop();
+const foldRow = (side, title, from, make, id) => {
+  const d = el('details', {class: 'fold', 'data-c': id}, el('summary', {}, el('span', {class: 'side ' + side}, SIDE[side]), el('span', {class: 'ft'}, title), el('span', {class: 'small soft'}, from)));
+  d.addEventListener('toggle', () => { if (d.open && d.children.length === 1) { const m = make(); if (id) m.dataset.dup = ''; d.append(m); linkWords(d); } });
+  return d;
+};
+const plainText = s => ' ' + String(s).toLowerCase().replace(/[-\u2010-\u2015.'\u2019]/g, '').replace(/[^a-z0-9$%]+/g, ' ').trim() + ' ';
+const SAME = [['snap', 'food stamps'], ['biofuel', 'biofuels', 'ethanol', 'e15', 'rfs', 'renewable fuel'], ['h2a', 'farmworker', 'farmworkers', 'farm workers', 'guest workers', 'migrant workers', 'immigration'], ['herbicide', 'herbicides', 'glyphosate', 'dicamba', 'paraquat', 'weed killer', 'roundup'], ['pesticide', 'pesticides', 'insecticide', 'bug killer', 'crop sprays'], ['subsidy', 'subsidies', 'farm payments', 'farm program payments', 'government payments'], ['tariff', 'tariffs', 'trade war', 'trade balance'], ['meatpacking', 'meatpackers', 'beef', 'cattle', 'packers'], ['crp', 'conservation', 'cover crops', 'eqip'], ['ad hoc', 'emergency aid', 'bailout', 'farmer bridge', 'bridge assistance'], ['clean water act', 'wotus', 'wetlands']];
+const hay = a => { let t = plainText(a.join(' ')); const add = SAME.filter(g => g.some(x => t.includes(' ' + x + ' '))); return t + add.flat().join(' ') + ' '; };
+const flt = {q: '', side: '', kind: '', day: ''};
+const evidenceView = () => {
+  const out = el('div', {class: 'stack'}), count = el('p', {class: 'soft', role: 'status'});
+  let shown = [];
+  const draw = () => {
+    const q = plainText(flt.q).trim().split(' ').filter(Boolean), hit = (x, a) => (!q.length || (h => q.every(w => h.includes(' ' + w)))(hay([...a, B.days[x.day - 1].title]))) && (!flt.side || x.side === flt.side || x.side === 'both') && (!flt.day || x.day === +flt.day);
+    shown = flt.kind && flt.kind !== 'gov' ? [] : cards().filter(c => hit(c, [c.id, c.tag, c.para, c.plain, citation(c)]));
+    const ls = flt.kind === 'gov' ? [] : B.leads.filter(l => (!flt.kind || l.kind.toLowerCase().includes(flt.kind)) && hit(l, [l.title, l.authors, l.pub, l.quals, l.gist]));
+    count.textContent = `${shown.length} quoted ${shown.length === 1 ? 'card' : 'cards'} and ${ls.length} ${ls.length === 1 ? 'source' : 'sources'} to cut yourself`;
+    out.replaceChildren(
+      ...(shown.length ? [el('h3', {}, 'Government quotes, ready to read'), ...shown.map(c => cardRow(c))] : []),
+      ...(ls.length ? [el('h3', {style: 'margin-top:16px'}, 'Sources to cut yourself'), ...ls.map(l => foldRow(l.side, l.title, l.pub.split(',')[0] + ', ' + year(l.date), () => leadBox(l)))] : []));
+    if (!shown.length && !ls.length) out.append(el('p', {}, 'Nothing matches. Try a shorter search or fewer filters.'));
+  };
+  const sel = (k, label, opts) => { const s = el('select', {id: 'f-' + k}, opts.map(([v, t]) => el('option', {value: v}, t))); s.value = flt[k]; s.addEventListener('change', () => { flt[k] = s.value; draw(); }); return el('label', {for: 'f-' + k}, label, s); };
+  const inp = el('input', {id: 'f-q', type: 'search', value: flt.q, placeholder: 'crop insurance'});
+  inp.addEventListener('input', () => { flt.q = inp.value.trim(); draw(); });
+  draw();
+  return [el('section', {}, el('h2', {}, 'Evidence library'), el('div', {class: 'filters'}, el('label', {for: 'f-q'}, 'Search', inp),
+    sel('side', 'Side', [['', 'Either side'], ['aff', 'Affirmative'], ['neg', 'Negative']]),
+    sel('kind', 'Source', [['', 'All sources'], ['gov', 'Government'], ['university', 'University'], ['journalist', 'Journalists'], ['think tank', 'Think tanks'], ['lobbying', 'Lobbying groups'], ['advocacy', 'Advocacy groups']]),
+    sel('day', 'Topic', [['', 'All topics'], ...B.days.map(d => [String(d.n), d.title])])), count,
+    tray(), el('div', {class: 'row', style: 'margin-bottom:16px'}, el('button', {class: 'btn alt', type: 'button', on: {click: e => copy(newest(shown).map(cardText).join('\n----------\n\n'), e.currentTarget)}}, 'Copy all of these quotes'), saveBtn(() => shown, 'Farm policy evidence', 'Save all of these to print')), out)];
+};
+
+/* Card builder with rule checks */
+const DK = KEY + '-draft', FIELDS = ['tag', 'side', 'authors', 'quals', 'title', 'pub', 'date', 'url', 'accessed', 'page', 'para', 'read'];
+let draft = {side: 'aff', accessed: ''};
+try { draft = {...draft, ...JSON.parse(localStorage.getItem(DK) || '{}')}; } catch {}
+const keepDraft = () => { try { localStorage.setItem(DK, JSON.stringify(draft)); } catch {} };
+const prefill = l => { draft = {tag: '', side: l.side === 'both' ? 'aff' : l.side, authors: l.authors, quals: l.quals, title: l.title, pub: l.pub, date: l.date, url: l.url, accessed: nice(today()), page: '', para: '', read: ''}; keepDraft(); };
+const check = d => {
+  const p = norm(d.para), r = norm(d.read), i = r ? p.indexOf(r) : -1, mark = '(?:\\[?\\d{1,3}\\]?)?', end = new RegExp('[.?!:]["”’)\\]]*' + mark + '$'), before = p.slice(0, Math.max(i, 0)).trim().replace(/["“‘(\[]+$/, '').trim();
+  return [
+    [!!norm(d.tag), 'Tag written'],
+    [!!norm(d.authors), 'Author named, or the words "No author provided"'],
+    [!!norm(d.quals), 'Author or organization qualifications given'],
+    [!!norm(d.title) && !!norm(d.pub), 'Title and publication given'],
+    [!!norm(d.date), 'Full date given, or the words "No publication date available"'],
+    [/^https?:\/\/\S+\.\S+/.test(norm(d.url)), 'Web address given'],
+    [!!norm(d.accessed), 'Date you opened the page given'],
+    [p.length > 40, 'Complete paragraph pasted'],
+    [i >= 0, 'Read-aloud part matches the paragraph exactly, in one piece'],
+    [i >= 0 && (!before || end.test(before)), 'Read-aloud part starts at the first word of a sentence', 1],
+    [i >= 0 && end.test(r), 'Read-aloud part ends where a sentence ends', 1],
+  ];
+};
+const myView = () => {
+  const list = el('ul', {class: 'checks'}), saveB = el('button', {class: 'btn', type: 'button'}, 'Save card, 30 points'), mine = el('div', {class: 'stack'});
+  const paint = () => { const c = check(draft); list.replaceChildren(...c.map(([ok, t, soft]) => el('li', {class: ok ? 'ok' : ''}, (ok ? 'Done: ' : soft ? 'Check this yourself: ' : 'Needed: ') + t))); return c.every(x => x[0] || x[2]); };
+  const f = (k, label, hint, area, full) => {
+    const n = el(area ? 'textarea' : 'input', {id: 'c-' + k, maxlength: area ? 6000 : 500}); n.value = draft[k] || '';
+    n.addEventListener('input', () => { draft[k] = n.value; keepDraft(); paint(); });
+    return el('label', {for: 'c-' + k, class: full && 'full'}, label, hint ? el('span', {}, ' ' + hint) : null, n);
+  };
+  const side = el('select', {id: 'c-side'}, Object.entries(SIDE).map(([v, t]) => el('option', {value: v}, t))); side.value = draft.side || 'aff';
+  side.addEventListener('change', () => { draft.side = side.value; keepDraft(); });
+  const drawMine = () => {
+    const l = cutsList();
+    mine.replaceChildren(...(l.length ? [el('div', {class: 'row'}, saveBtn(() => cutsList().map(c => ({...c, source: c})), 'My own cards', 'Save all my cards to print')), ...l.map(c => {
+      const rm = el('button', {class: 'btn alt', type: 'button'}, 'Delete');
+      rm.addEventListener('click', () => { if (rm.textContent === 'Delete') { rm.textContent = 'Delete for good?'; return; } S.cuts[c.id] = {gone: 1, t: Date.now()}; save(); setPicks(picks.filter(x => x !== c.id)); drawMine(); });
+      const v = {...c, source: c};
+      return el('article', {class: 'panel'}, el('div', {class: 'cardhead'}, el('span', {class: 'side ' + c.side}, SIDE[c.side])), el('h3', {}, c.tag || 'Card without a tag'), el('p', {class: 'cite', style: 'margin-top:6px'}, citation(v)), quote(c), el('div', {class: 'row'}, el('button', {class: 'btn alt', type: 'button', on: {click: e => copy(cardText(v), e.currentTarget)}}, 'Copy card'), pickBtn(c.id), rm));
+    })] : [el('p', {}, 'No cards yet. Open an original source, paste one paragraph above, and your first card will appear here.')]));
+  };
+  saveB.addEventListener('click', () => {
+    if (!paint()) { toast('Fix the items marked "Needed" first.'); list.scrollIntoView({block: 'center'}); return; }
+    const c = {t: Date.now()}; FIELDS.forEach(k => { c[k] = norm(draft[k]); }); c.side = draft.side || 'aff';
+    if (cutsList().some(x => x.read === c.read)) { toast('You already saved this quote.'); return; }
+    S.cuts['c' + c.t] = c; draft = {side: c.side, accessed: ''}; keepDraft(); save(); fireworks(3); render(); toast('Card saved. 30 points.');
+  });
+  redrawMine = drawMine;
+  paint(); drawMine();
+  return [el('section', {}, el('h2', {}, 'Cut your own card'), el('p', {class: 'read'}, 'Paste one full paragraph from the source, then copy out the sentences you will read. The list checks the parts of the Stoa rules a computer can check. You still have to make sure the quote is fair to the author.'),
+      el('div', {class: 'panel stack'}, el('div', {class: 'form'}, f('tag', 'Tag', '(your one-line claim)', 0, 1), el('label', {for: 'c-side'}, 'Side', side), f('authors', 'Author'), f('quals', 'Qualifications'), f('title', 'Title'), f('pub', 'Publication'), f('date', 'Date published'), f('url', 'Web address'), f('accessed', 'Date you opened it'), f('page', 'Page', '(if printed)'), f('para', 'Full paragraph', '(copied exactly)', 1, 1), f('read', 'Part you read aloud', '(whole sentences from that paragraph)', 1, 1)), list, el('div', {class: 'row'}, saveB, el('button', {class: 'btn alt', type: 'button', on: {click: () => { draft = {side: 'aff', accessed: nice(today())}; keepDraft(); render(); }}}, 'Clear the form')))),
+    el('section', {}, el('h2', {}, 'My saved cards'), canStore ? null : el('p', {class: 'warn'}, 'This browser is not saving your progress. Copy your cards before you close the page.'), tray(), mine)];
+};
+
+/* Rules */
+const rulesView = () => {
+  const ul = a => el('ul', {class: 'rules'}, a.map(t => el('li', {}, t)));
+  return [el('section', {}, el('h2', {}, 'Stoa evidence rules, in plain words'), el('p', {class: 'read'}, 'A summary of the Team Policy rules and Stoa evidence standards as read on December 31, 2026. The official ', link('https://stoa-rulebook.netlify.app', 'Stoa rulebook'), ' decides any question. Check it before each tournament.'),
+    el('div', {class: 'two'},
+      el('div', {class: 'panel'}, el('h3', {}, 'On your paper'), ul(['Bring evidence on paper. Only a timer may be electronic.', 'Print at least the complete paragraph the quote comes from.', 'Put the citation right above or below the quote.', 'Cite every listed author, the publication, the full date, the web address, and the page number if printed.', 'If there is no date, give the date last updated and the date you opened it.', 'Add the author\'s qualifications and your access date. If there is no author or date, say so in the citation.'])),
+      el('div', {class: 'panel'}, el('h3', {}, 'When you read it aloud'), ul(['Read word for word, from the first word of a sentence to its ending punctuation.', 'Do not add, remove or change words, and do not add your own dots.', 'Do not join sentences that sit apart. Cite each one, or say "later in the article."', 'For a chart or table, read only its labels, values and units.', 'Stay true to what the author meant.', 'Hand over your evidence when the other team or the judge asks.'])),
+      el('div', {class: 'panel'}, el('h3', {}, 'Choosing sources'), ul(['Look for experts and named authors.', 'Avoid blogs by non-experts, writing by friends, and work by students without a bachelor\'s degree.', 'A summary in your own words is an argument, not evidence. The plain-language text in this app is for learning. Read the highlighted quote in a round.', 'Know each group\'s point of view. Say it plainly if you are asked.'])),
+      el('div', {class: 'panel'}, el('h3', {}, 'Speech times'), ul(['Each constructive speech: 8 minutes', 'Each cross-examination: 3 minutes', 'Each rebuttal: 5 minutes', 'Prep time: 5 minutes for each team', 'Rebuttals may not bring in new lines of argument. New evidence for an existing argument is a different matter, so check the rulebook wording.'])))) ];
+};
+
+/* Stickers */
+const stickersView = () => {
+  const n = Object.keys(S.days).length;
+  return [el('section', {}, el('h2', {}, 'My stickers'), el('p', {}, n ? `${n} of ${N} days finished.` : 'Finish a day of reading to earn your first sticker.'),
+    el('ul', {class: 'stickers'}, [...B.days.map((d, i) => art(i)), RIBBON].map(([name, a], i) => { const has = i < N ? S.days[i + 1] : allDone(); return el('li', {class: has ? '' : 'no'}, el('div', {svg: svg(a)}), el('b', {}, name), el('br'), el('span', {class: 'small soft'}, has ? (i < N ? 'Earned ' + nice(S.days[i + 1]) : 'Every day finished') : i < N ? 'Finish Day ' + (i + 1) : 'Finish every day')); })),
+    n ? el('div', {class: 'row', style: 'margin-top:18px'}, el('button', {class: 'btn', type: 'button', on: {click: () => fireworks(12)}}, 'Set off fireworks')) : null),
+    el('section', {}, el('h2', {}, 'How points work'), el('ul', {class: 'rules'}, ['Learn a card: 10', 'Read an original source: 5', 'Read an update: 5', 'Right answer on the first try: 10', 'Cut your own card: 30', 'Finish a day: 50'].map(t => el('li', {}, t))))];
+};
+
+const homeView = () => [el('h1', {}, 'Farm policy briefing'), el('p', {class: 'lead'}, B.resolution),
+  el('ul', {class: 'areas'}, AREAS.map(([id, t, sub]) => el('li', {}, el('a', {href: '#' + id}, el('b', {}, t), el('span', {}, sub)))))];
+/* Cite. The reading and checking is in cite.js */
+const PARTS = [['authors', 'Authors', '(every one listed)'], ['quals', 'Qualifications'], ['title', 'Title'], ['pub', 'Publication'], ['date', 'Date published'], ['updated', 'Date last updated', '(only if no date published)'], ['page', 'Page', '(book, PDF or printed source)']];
+const MARK = {yes: 'Confirmed', look: 'Check this yourself', no: 'Missing'};
+const WHY = {
+  pdf: 'This is a PDF, and the tool cannot read those yet. Open it and fill in the boxes below.',
+  refused: 'This website would not let the tool read the page. Open it yourself and fill in the boxes below.',
+  gone: 'There is no page at this address, or it has moved. Check the address and try again.',
+  copy: 'Open the page yourself and fill in the boxes below. The citation is built as you type.',
+  slow: 'The page took too long to open. Try again, or fill in the boxes below.',
+  thin: 'The tool could not find an article at this address. Make sure it opens, then fill in the boxes below.',
+  backup: 'This website would not let the tool read the page, so a backup service supplied these details. SourceCheck could not check them. Compare every part with the page.',
+  busy: 'Too many pages were read in the last minute. Wait a minute and try again, or fill in the boxes below.',
+  offline: 'The page could not be opened. Check your connection and try again, or fill in the boxes below.'};
+let cite = null, citeStop = null, citeBusy = '', citeDone = () => {};
+const citeView = () => {
+  const live = !window.claude, box = el('input', {id: 'cite-url', type: 'url', inputmode: 'url', autocomplete: 'off', spellcheck: 'false', placeholder: 'https://', 'aria-describedby': 'cite-err cite-note'}), err = el('p', {id: 'cite-err', class: 'warn', role: 'alert', hidden: true});
+  const go = el('button', {class: 'btn', type: 'submit'}, 'Generate Citation'), out = el('div', {}), say = el('p', {class: 'sr', role: 'status'});
+  const show = focus => {
+    if (!cite) { out.replaceChildren(); return; }
+    const {url, f, r} = cite, made = el('p', {class: 'made', id: 'cite-made'}), sum = el('p', {});
+    const paint = () => {
+      made.textContent = Cite.build(f, url, cite.accessed, cite.none);
+      const need = PARTS.filter(([k]) => r[k] && r[k][0] !== 'yes').map(p => p[1].toLowerCase());
+      sum.textContent = need.length ? `Not confirmed yet: ${need.join(', ')}. Compare these with the page before you use the citation.` : 'Every part matches the page. Open it once yourself to make sure no author is missing.';
+    };
+    const part = ([k, label, hint]) => {
+      const n = el('input', {id: 'cite-' + k, maxlength: 600, autocomplete: 'off'}), note = el('p', {id: 'cite-n-' + k}), row = el('div', {}, el('label', {for: 'cite-' + k}, label, hint ? el('span', {}, ' ' + hint) : null, n), note);
+      const none = el('button', {class: 'btn alt', type: 'button', style: 'margin-top:8px', on: {click: () => { cite.none[k] = 1; r[k] = ['yes', 'You looked, and the page gives none. The citation says so.']; mark(); paint(); n.focus(); }}}, k === 'authors' ? 'The page names no author' : 'The page gives no date');
+      const mark = () => { const c = r[k]; row.className = 'part ' + (c ? c[0] : ''); note.hidden = !c; if (c) { note.replaceChildren(el('b', {}, MARK[c[0]] + '. '), c[1], ...((k === 'authors' || k === 'date') && !norm(f[k]) && !cite.none[k] ? [el('br'), none] : [])); n.setAttribute('aria-describedby', note.id); } };
+      n.value = f[k] || '';
+      n.addEventListener('input', () => { f[k] = n.value; delete cite.none[k]; if (r[k]) r[k] = norm(n.value) ? ['look', 'You typed this. Make sure it matches the page.'] : ['no', k === 'authors' || k === 'date' ? 'Look on the page for this.' : 'This part is blank.']; mark(); paint(); });
+      mark();
+      return row;
+    };
+    const bad = cite.why || cite.backup ? el('p', {class: 'warn', id: 'cite-bad'}, WHY[cite.why || 'backup']) : null;
+    const h = el('h2', {tabindex: '-1', 'aria-describedby': bad ? 'cite-bad' : 'cite-made'}, 'Your citation');
+    out.replaceChildren(
+      el('section', {style: 'margin-top:34px'}, h, bad,
+        el('div', {class: 'panel'}, made, el('div', {class: 'row'}, el('button', {class: 'btn', type: 'button', on: {click: e => copy(made.textContent, e.currentTarget)}}, 'Copy citation'), el('a', {class: 'btn alt', href: url, target: '_blank', rel: 'noopener'}, 'Open the page')))),
+      el('section', {}, el('h2', {}, 'SourceCheck'), sum, el('div', {class: 'panel parts'}, PARTS.map(part),
+        el('div', {class: 'part yes'}, el('div', {}, el('b', {}, 'Web address'), el('div', {class: 'fixed'}, url)), el('p', {}, el('b', {}, 'Confirmed. '), 'Exactly as you pasted it.')),
+        el('div', {class: 'part yes'}, el('div', {}, el('b', {}, 'Date you opened it'), el('div', {class: 'fixed'}, cite.accessed)), el('p', {}, el('b', {}, 'Confirmed. '), 'Today\'s date when you pressed the button.'))),
+      el('p', {class: 'soft read', style: 'margin-top:14px'}, 'Put the citation directly above or below the quote. Avoid blogs by non-experts, work by students without a bachelor\'s degree, and anything by you or your friends. ', el('a', {href: '#rules'}, 'See the evidence rules'))));
+    paint();
+    if (focus) { h.focus({preventScroll: true}); h.scrollIntoView({block: 'start'}); }
+  };
+  const form = el('form', {class: 'ask', novalidate: true}, el('label', {for: 'cite-url'}, 'Web address of your source', box), go);
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const a = Cite.address(box.value);
+    err.hidden = !a.error; err.textContent = a.error || ''; box.setAttribute('aria-invalid', String(!!a.error));
+    if (a.error) { cite = null; show(); box.focus(); return; }
+    if (citeStop) citeStop.abort();
+    const stop = citeStop = new AbortController();
+    cite = null; citeBusy = a.url; wait();
+    const got = live ? await Cite.run(a.url, stop.signal) : {why: 'copy'};
+    if (citeStop !== stop) return;
+    const blank = Object.fromEntries(PARTS.map(([k]) => [k, '']));
+    cite = {none: {}, url: a.url, accessed: nice(today()), f: {...blank, ...got.f}, why: got.why, backup: got.backup, r: got.r || Object.fromEntries(['authors', 'quals', 'title', 'pub', 'date'].map(k => [k, ['no', 'Copy this from the page.']]))};
+    citeBusy = '';
+    if (view === 'cite') citeDone();
+  });
+  /* The page may be left and reopened while an address is being read */
+  const wait = () => { go.disabled = !!citeBusy; go.textContent = citeBusy ? 'Reading the page' : 'Generate Citation'; say.textContent = citeBusy ? 'Reading the page' : ''; if (citeBusy) { box.value = citeBusy; out.replaceChildren(); } };
+  citeDone = () => { wait(); show(true); };
+  wait();
+  if (cite) box.value = cite.url;
+  show();
+  return [el('h1', {}, 'Cite'), el('p', {class: 'lead'}, 'Paste the address of a web page. Citation Generator writes a citation that follows the 2026-2027 Stoa rules, and SourceCheck compares it with the page.'),
+    live ? null : el('p', {class: 'warn'}, 'This copy of the app cannot read web pages. ', link('https://spero-debate.github.io/farm-policy/#cite', 'Use Cite on the public site'), ', or press the button here and fill in the boxes yourself.'),
+    form, err, el('p', {id: 'cite-note', class: 'soft small read', style: 'margin-top:10px'}, 'Use public pages only. The address is sent to Jina Reader, an outside service that opens the page for this tool. If that fails, it is sent to Wikipedia\'s citation service. These are automatic checks and can be wrong, so always look at the page yourself.'), say, out].filter(Boolean);
+};
+const soonView = () => [el('h1', {}, AREAS.find(a => a[0] === view)[1]), el('p', {class: 'lead'}, 'Coming soon.')];
+
+const VIEWS = {home: homeView, research: soonView, brief: soonView, cite: citeView, coaching: soonView, library: soonView, today: todayView, evidence: evidenceView, 'my-cards': myView, rules: rulesView, stickers: stickersView, words: wordsView};
+const render = () => {
+  const learn = isLearn(), m = $('main');
+  $('nav').parentNode.hidden = !learn; $('back').hidden = view === 'home';
+  if (!learn && m.dataset.view === view) return;
+  m.dataset.view = view;
+  shutWord(); score(); m.replaceChildren(...VIEWS[view]()); if (learn) linkWords(m);
+};
+addEventListener('hashchange', () => { const v = view; route(); render(); if (dayN) $('briefing').scrollIntoView(); else if (v !== view || view === 'today') scrollTo(0, 0); });
+route(); render();
+if (dayN) $('briefing').scrollIntoView();
+
+/* A pushed row changes only its own part of the page, so nobody loses their place */
+const refreshNews = () => { nav(); const n = $('news'); if (n && !n.contains(document.activeElement)) { n.replaceWith(newsBox()); linkWords($('news')); } };
+const refreshCards = ids => { const all = new Map(cards().map(c => [c.id, c])); ids.forEach(id => { const n = $('card-' + id), c = all.get(id); if (n && c) { const b = cardBox(c); if ('dup' in n.dataset) b.dataset.dup = ''; n.replaceWith(b); } const w = rowOf(id); if (w && c) w.querySelector('.ft').textContent = rowTitle(c); }); document.querySelectorAll('.tray').forEach(x => x.paint()); linkWords($('main')); };
+const refreshProgress = () => {
+  if (view === 'my-cards') { score(); if (redrawMine) redrawMine(); return; }
+  if (touched) { score(); return; }
+  const y = scrollY; pin(); render(); scrollTo(0, y);
+};
+const putNews = l => { live.news = l; refreshNews(); };
+const putWords = l => { live.words = l.filter(w => w && text(w.term) && text(w.def)).map(w => ({...w, also: Array.isArray(w.also) ? w.also.filter(text) : []})); finder = null; if (view === 'words') render(); else if (isLearn()) linkWords($('main')); };
+const putCards = m => { const old = live.cards, ids = [...new Set([...Object.keys(m), ...Object.keys(old)])].filter(id => JSON.stringify(m[id]) !== JSON.stringify(old[id])); live.cards = m; if (!ids.length) return; if (ids.some(id => !$('card-' + id) && !rowOf(id)) && !touched && view !== 'my-cards') { const y = scrollY; render(); scrollTo(0, y); } else refreshCards(ids); };
+/* On the public website, updates come from live.enc, checked on opening, on returning to the tab and every half hour */
+let seen = '', asked = 0;
+const pull = async () => {
+  asked = Date.now();
+  try {
+    const raw = await readLive(), d = JSON.parse(raw);
+    live.state = 'on';
+    if (raw === seen) return;
+    seen = raw;
+    if (text(d.checked)) live.checked = d.checked;
+    if (d.words && d.words.length) putWords(d.words);
+    putCards(d.cards || {});
+    putNews((d.news || []).filter(n => n && text(n.id) && text(n.title) && text(n.date) && text(n.added)));
+  } catch { if (live.state !== 'on') { live.state = 'off'; refreshNews(); } }
+};
+(async () => {
+  if (!window.claude || !claude.use) {
+    pull(); setInterval(pull, 18e5);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - asked > 6e5) pull(); });
+    return;
+  }
+  claude.use('downloads').then(d => { if (d) { dl = d; document.querySelectorAll('.savefile').forEach(b => { b.hidden = false; }); } }).catch(() => {});
+  const late = setTimeout(() => { if (live.state === 'waiting') { live.state = 'off'; refreshNews(); } }, 10000);
+  const ok = () => { live.state = 'on'; clearTimeout(late); }, bad = () => { if (live.state !== 'on') { live.state = 'off'; clearTimeout(late); refreshNews(); } };
+  let db = null;
+  try { db = await claude.use('db'); } catch {}
+  if (!db) { bad(); return; }
+  db.collection('news').onSnapshot(s => { ok(); putNews(s.docs.map(d => ({...d.data(), id: d.id}))); }, bad);
+  db.doc('meta/status').onSnapshot(s => { if (s.exists) { live.checked = s.data().lastChecked; refreshNews(); } }, () => {});
+  db.collection('words').onSnapshot(s => putWords(s.docs.map(d => d.data())), () => {});
+  db.collection('cards').onSnapshot(s => { const m = {}; s.docs.forEach(d => { m[d.id] = d.data(); }); putCards(m); }, () => {});
+  try {
+    const user = await claude.use('user'), id = user && await user.id();
+    if (!id) return;
+    const doc = db.doc('data/users/' + id + '/progress');
+    let first = true;
+    doc.onSnapshot(s => {
+      if (s.exists && mergeIn(s.data())) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} refreshProgress(); }
+      if (first && !(s.metadata && s.metadata.fromCache)) { first = false; remote = doc; if (Object.keys(S.act).length) push(); }
+    }, () => {});
+  } catch {}
+})();
+};
+
+/* The public copy is locked with a shared password. The private copy on claude.ai is not. See tools/lock.py */
+(async () => {
+  const $ = id => document.getElementById(id), box = $('lock'), err = $('lock-err'), pass = $('lock-pass'), go = $('lock-go'), SAVED = 'spero-lock';
+  if (window.claude) {
+    const s = document.createElement('script');
+    s.src = 'evidence.js'; s.onload = s.onerror = () => { box.remove(); $('lock-wait').remove(); document.body.classList.remove('locked'); startApp(); }; document.body.append(s);
+    return;
+  }
+  const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), utf = s => new TextEncoder().encode(s);
+  const get = async (name, cache) => { const c = new AbortController(), t = setTimeout(() => c.abort(), 45000); let r; try { r = await fetch(name, {cache, signal: c.signal}); if (r.ok) r = new Response(await r.arrayBuffer()); } finally { clearTimeout(t); } if (!r.ok) throw new Error(name); return r; };
+  const open = (key, name, b) => crypto.subtle.decrypt({name: 'AES-GCM', iv: b.slice(0, 12), additionalData: utf(name)}, key, b.slice(12));
+  const use = raw => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+  const stores = () => { const l = []; for (const n of ['localStorage', 'sessionStorage']) try { window[n].getItem(SAVED); l.push(window[n]); } catch {} return l; };
+  const say = t => { err.textContent = t; err.hidden = !t; pass.removeAttribute('aria-invalid'); };
+  const enter = async raw => {
+    const key = await use(raw), read = async (name, cache) => new TextDecoder().decode(await open(key, name, new Uint8Array(await (await get(name, cache)).arrayBuffer())));
+    const data = await read('evidence.enc', 'no-cache');
+    window.BRIEFING = JSON.parse(data.slice(data.indexOf('{'), data.lastIndexOf('}') + 1));
+    box.remove(); $('lock-wait').remove(); document.body.classList.remove('locked');
+    startApp(() => read('live.enc', 'no-cache'));
+  };
+  let lock = null;
+  const ready = async () => { lock = lock || await (await get('lock.json', 'no-cache')).json(); return lock; };
+  const LOST = e => e && e.name === 'OperationError' ? 'The app\'s files are out of step. Wait a few minutes, then try again.' : 'The app did not load. Check your connection and try again.';
+  const slow = setTimeout(() => { $('lock-wait').hidden = false; }, 600);
+  try {
+    await ready();
+    for (const s of stores()) {
+      const k = s.getItem(SAVED);
+      if (!k) continue;
+      const [id, raw] = k.split(' ');
+      if (id === lock.salt) { try { await enter(bytes(raw)); clearTimeout(slow); return; } catch (e) { if (box.isConnected && /OperationError|DataError|InvalidCharacterError/.test(e.name)) s.removeItem(SAVED); throw e; } }
+      s.removeItem(SAVED); say('The password has changed. Enter the new one.');
+    }
+  } catch (e) { if (!box.isConnected) throw e; say(LOST(e)); }
+  clearTimeout(slow); $('lock-wait').hidden = true; box.hidden = false;
+  if (!window.crypto || !crypto.subtle) { say('This browser is too old to open the app. Update it, or use another one.'); go.disabled = true; return; }
+  $('lock-show').addEventListener('change', e => { pass.type = e.target.checked ? 'text' : 'password'; });
+  pass.addEventListener('paste', e => { const t = e.clipboardData && e.clipboardData.getData('text'); if (t && /[\r\n]/.test(t)) { e.preventDefault(); pass.setRangeText(t.replace(/\s+/g, ' '), pass.selectionStart, pass.selectionEnd, 'end'); } });
+  box.querySelector('form').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const p = pass.value.normalize('NFKC').trim().split(/\s+/).join(' ').toLowerCase();
+    if (!p) { say('Enter the password.'); pass.focus(); return; }
+    go.disabled = true; go.textContent = 'Opening'; say('');
+    let raw = null;
+    try {
+      await ready();
+      const k = bytes(lock.key), base = await crypto.subtle.importKey('raw', utf(p), 'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey({name: 'PBKDF2', hash: 'SHA-256', salt: bytes(lock.salt), iterations: lock.rounds}, base, {name: 'AES-GCM', length: 256}, false, ['decrypt']);
+      try { raw = new Uint8Array(await open(key, 'lock.json', k)); } catch { say('That is not the password. Try again.'); pass.setAttribute('aria-invalid', 'true'); lock = null; }
+      if (raw) {
+        const keep = $('lock-keep').checked ? 'localStorage' : 'sessionStorage';
+        await enter(raw);
+        try { window[keep].setItem(SAVED, lock.salt + ' ' + btoa(String.fromCharCode(...raw))); } catch {}
+        const h = [...document.querySelectorAll('h1,h2')].find(x => x.offsetHeight); if (h && !/^#day-/.test(location.hash)) { h.tabIndex = -1; h.focus({preventScroll: true}); }
+        return;
+      }
+    } catch (e) { if (!box.isConnected) throw e; say(LOST(e)); }
+    go.disabled = false; go.textContent = 'Open the app'; pass.focus(); pass.select();
+  });
+  pass.focus();
+})();
+</script>
+</body>
+</html>
